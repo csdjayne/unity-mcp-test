@@ -113,7 +113,7 @@ public class PlatformerPlayer : MonoBehaviour
 
     private static bool ReadJumpPressed()
     {
-        return (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame) ||
+        return (Keyboard.current != null && (Keyboard.current.spaceKey.wasPressedThisFrame || Keyboard.current.spaceKey.isPressed)) ||
                (Gamepad.current != null && Gamepad.current.buttonSouth.wasPressedThisFrame);
     }
 
