@@ -18,3 +18,7 @@ Collect the three cyan gems, then reach the gold finish pad. Falling below the c
 - Input System package for keyboard/gamepad input
 
 Open `Assets/Scenes/SkywaySprint.unity` and press Play.
+
+## Gameplay video
+
+[Watch the OBS gameplay recording](Recordings/skyway-sprint-gameplay.mp4)
